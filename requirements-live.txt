@@ -1,0 +1,9 @@
+# Dependencias del pipeline en vivo (live/). Versiones fijas: el modelo .joblib
+# debe cargarse con la misma versión de scikit-learn con la que se entrenó.
+requests==2.34.2
+numpy==2.4.6
+pandas==3.1.1
+scipy==1.17.1
+scikit-learn==1.9.1
+joblib==1.6.0
+tzdata==2026.6

@@ -42,6 +42,52 @@ nba-predictor/
 
 ---
 
+## 🔴 NBA Live Predictor (temporada 2026-27)
+
+El modelo ya no es solo un ejercicio histórico: **predice cada día los partidos de la temporada en curso** y publica su accuracy real.
+
+👉 **Dashboard en vivo:** https://jonathan-dev-pied.vercel.app/projects/nba-game-predictor/live
+
+```
+GitHub Actions (3 veces al día)
+     ↓
+API pública de ESPN → boxscores nuevos → data/live/team_games.csv
+     ↓
+Promedios móviles últimos 10 partidos (mismas features del modelo original)
+     ↓
+Regresión Logística congelada → predicciones de HOY → data/live/predictions_log.csv
+     ↓
+output/predictions.json  →  portafolio (Next.js, ISR cada 15 min)
+```
+
+**Reglas para que la evaluación sea honesta:**
+- Solo se predicen partidos que **no han empezado**; cada predicción se guarda con su hora y **nunca se modifica**. El historial de commits del bot es la prueba.
+- El modelo se entrena con temporadas completas anteriores y se **congela** toda la temporada.
+- Los partidos jugados antes del lanzamiento se muestran aparte como **simulación** (cada uno usa solo datos previos a él), sin mezclarse con las predicciones en vivo.
+- Cada predicción incluye los 3 factores que más la movieron (aporte de cada estadística al logit).
+
+**Por qué ESPN y no `nba_api`:** stats.nba.com bloquea las peticiones desde servidores en la nube (como GitHub Actions); la API pública de ESPN responde de forma confiable y trae las mismas estadísticas de equipo.
+
+### Correr el pipeline en local
+
+```bash
+pip install -r requirements-live.txt
+python -m live.build_history 2024 2025 2026 2027   # historial (una vez)
+python -m live.train --current 2027                # validación + modelo congelado
+python -m live.update --backtest                   # simulación de lo ya jugado (una vez)
+python -m live.update                              # corrida diaria
+```
+
+| Archivo | Qué hace |
+|---|---|
+| `live/espn.py` | Cliente de la API de ESPN (calendario y boxscores) |
+| `live/features.py` | Promedios móviles y features local vs visitante (compartido entre entrenamiento y predicción) |
+| `live/train.py` | Split temporal, validación y modelo final |
+| `live/update.py` | Job diario: datos nuevos, predicciones, resultados y JSON para la web |
+| `.github/workflows/daily-predictions.yml` | Programación en GitHub Actions |
+
+---
+
 ## 📊 Pipeline de Datos
 
 ```

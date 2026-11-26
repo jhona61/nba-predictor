@@ -4,3 +4,4 @@ nba_env/
 __pycache__/
 *.pyc
 data/raw/*.csv
+.venv/
