@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T02:18:43+00:00",
+ "generated_at": "2026-12-24T16:59:01+00:00",
  "season": "2026-27",
  "model": {
   "name": "Regresión Logística",
@@ -26,10 +26,10 @@
  },
  "summary": {
   "live": {
-   "n": 168,
-   "correct": 96,
-   "accuracy": 0.5714,
-   "home_win_rate": 0.5
+   "n": 183,
+   "correct": 104,
+   "accuracy": 0.5683,
+   "home_win_rate": 0.4809
   },
   "backtest": {
    "n": 270,
@@ -38,42 +38,42 @@
    "home_win_rate": 0.5185
   },
   "all": {
-   "n": 438,
-   "correct": 249,
-   "accuracy": 0.5685,
-   "home_win_rate": 0.5114
+   "n": 453,
+   "correct": 257,
+   "accuracy": 0.5673,
+   "home_win_rate": 0.5033
   }
  },
  "calibration": [
   {
    "range": "50–55%",
-   "n": 73,
-   "accuracy": 0.4795,
-   "avg_confidence": 0.521
+   "n": 76,
+   "accuracy": 0.4868,
+   "avg_confidence": 0.5212
   },
   {
    "range": "55–60%",
-   "n": 87,
-   "accuracy": 0.5402,
+   "n": 90,
+   "accuracy": 0.5222,
    "avg_confidence": 0.5764
   },
   {
    "range": "60–65%",
-   "n": 74,
-   "accuracy": 0.5676,
-   "avg_confidence": 0.6224
+   "n": 76,
+   "accuracy": 0.5658,
+   "avg_confidence": 0.6223
   },
   {
    "range": "65–70%",
-   "n": 88,
-   "accuracy": 0.5568,
-   "avg_confidence": 0.6731
+   "n": 89,
+   "accuracy": 0.5506,
+   "avg_confidence": 0.673
   },
   {
    "range": "70–100%",
-   "n": 116,
-   "accuracy": 0.6552,
-   "avg_confidence": 0.772
+   "n": 122,
+   "accuracy": 0.6639,
+   "avg_confidence": 0.7713
   }
  ],
  "timeline": [
@@ -503,476 +503,58 @@
    "correct": 1,
    "cum_accuracy": 0.5685,
    "live": true
+  },
+  {
+   "date": "2026-12-23",
+   "games": 15,
+   "correct": 8,
+   "cum_accuracy": 0.5673,
+   "live": true
   }
  ],
- "upcoming": [
+ "upcoming": [],
+ "results": [
   {
-   "game_id": "401910172",
-   "date_utc": "2026-12-24T00:00Z",
+   "game_id": "401910186",
+   "date_utc": "2026-12-24T03:30Z",
    "et_date": "2026-12-23",
    "source": "live",
    "home": {
-    "abbr": "ATL",
-    "name": "Atlanta Hawks",
+    "abbr": "LAC",
+    "name": "LA Clippers",
+    "l10": "1-9"
+   },
+   "away": {
+    "abbr": "GS",
+    "name": "Golden State Warriors",
     "l10": "5-5"
    },
-   "away": {
-    "abbr": "DET",
-    "name": "Detroit Pistons",
-    "l10": "5-5"
-   },
-   "p_home": 0.3906,
-   "pick": "DET",
-   "predicted_at": "2026-12-23T16:59:08+00:00",
-   "factors": [
-    {
-     "stat": "REB",
-     "label": "rebotes",
-     "impact": 0.359,
-     "favors": "home"
-    },
-    {
-     "stat": "FG_PCT",
-     "label": "% de tiro de campo",
-     "impact": -0.336,
-     "favors": "away"
-    },
-    {
-     "stat": "FG3_PCT",
-     "label": "% de triples",
-     "impact": -0.31,
-     "favors": "away"
-    }
-   ]
-  },
-  {
-   "game_id": "401910173",
-   "date_utc": "2026-12-24T00:00Z",
-   "et_date": "2026-12-23",
-   "source": "live",
-   "home": {
-    "abbr": "ORL",
-    "name": "Orlando Magic",
-    "l10": "7-3"
-   },
-   "away": {
-    "abbr": "CHA",
-    "name": "Charlotte Hornets",
-    "l10": "6-4"
-   },
-   "p_home": 0.6617,
-   "pick": "ORL",
-   "predicted_at": "2026-12-23T16:59:08+00:00",
-   "factors": [
-    {
-     "stat": "REB",
-     "label": "rebotes",
-     "impact": 0.353,
-     "favors": "home"
-    },
-    {
-     "stat": "PTS",
-     "label": "puntos",
-     "impact": 0.209,
-     "favors": "home"
-    },
-    {
-     "stat": "FG3_PCT",
-     "label": "% de triples",
-     "impact": 0.158,
-     "favors": "home"
-    }
-   ]
-  },
-  {
-   "game_id": "401910174",
-   "date_utc": "2026-12-24T00:00Z",
-   "et_date": "2026-12-23",
-   "source": "live",
-   "home": {
-    "abbr": "WSH",
-    "name": "Washington Wizards",
-    "l10": "4-6"
-   },
-   "away": {
-    "abbr": "CLE",
-    "name": "Cleveland Cavaliers",
-    "l10": "4-6"
-   },
-   "p_home": 0.5565,
-   "pick": "WSH",
-   "predicted_at": "2026-12-23T16:59:08+00:00",
-   "factors": [
-    {
-     "stat": "BLK",
-     "label": "tapones",
-     "impact": 0.247,
-     "favors": "home"
-    },
-    {
-     "stat": "AST",
-     "label": "asistencias",
-     "impact": 0.15,
-     "favors": "home"
-    },
-    {
-     "stat": "STL",
-     "label": "robos",
-     "impact": -0.118,
-     "favors": "away"
-    }
-   ]
-  },
-  {
-   "game_id": "401910175",
-   "date_utc": "2026-12-24T00:30Z",
-   "et_date": "2026-12-23",
-   "source": "live",
-   "home": {
-    "abbr": "BOS",
-    "name": "Boston Celtics",
-    "l10": "10-0"
-   },
-   "away": {
-    "abbr": "POR",
-    "name": "Portland Trail Blazers",
-    "l10": "4-6"
-   },
-   "p_home": 0.7642,
-   "pick": "BOS",
+   "p_home": 0.2424,
+   "pick": "GS",
    "predicted_at": "2026-12-23T16:59:08+00:00",
    "factors": [
     {
      "stat": "PTS",
      "label": "puntos",
-     "impact": 0.505,
-     "favors": "home"
-    },
-    {
-     "stat": "FG3_PCT",
-     "label": "% de triples",
-     "impact": 0.385,
-     "favors": "home"
-    },
-    {
-     "stat": "FG_PCT",
-     "label": "% de tiro de campo",
-     "impact": 0.32,
-     "favors": "home"
-    }
-   ]
-  },
-  {
-   "game_id": "401910176",
-   "date_utc": "2026-12-24T00:30Z",
-   "et_date": "2026-12-23",
-   "source": "live",
-   "home": {
-    "abbr": "BKN",
-    "name": "Brooklyn Nets",
-    "l10": "6-4"
-   },
-   "away": {
-    "abbr": "SA",
-    "name": "San Antonio Spurs",
-    "l10": "8-2"
-   },
-   "p_home": 0.3748,
-   "pick": "SA",
-   "predicted_at": "2026-12-23T16:59:08+00:00",
-   "factors": [
-    {
-     "stat": "TOV",
-     "label": "pérdidas de balón",
      "impact": -0.465,
      "favors": "away"
     },
     {
      "stat": "FG_PCT",
      "label": "% de tiro de campo",
-     "impact": -0.424,
-     "favors": "away"
-    },
-    {
-     "stat": "FG3_PCT",
-     "label": "% de triples",
-     "impact": 0.25,
-     "favors": "home"
-    }
-   ]
-  },
-  {
-   "game_id": "401910177",
-   "date_utc": "2026-12-24T00:30Z",
-   "et_date": "2026-12-23",
-   "source": "live",
-   "home": {
-    "abbr": "MIA",
-    "name": "Miami Heat",
-    "l10": "8-2"
-   },
-   "away": {
-    "abbr": "CHI",
-    "name": "Chicago Bulls",
-    "l10": "5-5"
-   },
-   "p_home": 0.5211,
-   "pick": "MIA",
-   "predicted_at": "2026-12-23T16:59:08+00:00",
-   "factors": [
-    {
-     "stat": "AST",
-     "label": "asistencias",
-     "impact": -0.225,
-     "favors": "away"
-    },
-    {
-     "stat": "PTS",
-     "label": "puntos",
-     "impact": 0.198,
-     "favors": "home"
-    },
-    {
-     "stat": "FT_PCT",
-     "label": "% de tiros libres",
-     "impact": -0.172,
-     "favors": "away"
-    }
-   ]
-  },
-  {
-   "game_id": "401910178",
-   "date_utc": "2026-12-24T00:30Z",
-   "et_date": "2026-12-23",
-   "source": "live",
-   "home": {
-    "abbr": "NY",
-    "name": "New York Knicks",
-    "l10": "3-7"
-   },
-   "away": {
-    "abbr": "UTAH",
-    "name": "Utah Jazz",
-    "l10": "4-6"
-   },
-   "p_home": 0.2822,
-   "pick": "UTAH",
-   "predicted_at": "2026-12-23T16:59:08+00:00",
-   "factors": [
-    {
-     "stat": "FG_PCT",
-     "label": "% de tiro de campo",
-     "impact": -0.388,
-     "favors": "away"
-    },
-    {
-     "stat": "PTS",
-     "label": "puntos",
-     "impact": -0.335,
-     "favors": "away"
-    },
-    {
-     "stat": "TOV",
-     "label": "pérdidas de balón",
-     "impact": 0.322,
-     "favors": "home"
-    }
-   ]
-  },
-  {
-   "game_id": "401910179",
-   "date_utc": "2026-12-24T00:30Z",
-   "et_date": "2026-12-23",
-   "source": "live",
-   "home": {
-    "abbr": "PHI",
-    "name": "Philadelphia 76ers",
-    "l10": "4-6"
-   },
-   "away": {
-    "abbr": "HOU",
-    "name": "Houston Rockets",
-    "l10": "7-3"
-   },
-   "p_home": 0.1507,
-   "pick": "HOU",
-   "predicted_at": "2026-12-23T16:59:08+00:00",
-   "factors": [
-    {
-     "stat": "REB",
-     "label": "rebotes",
-     "impact": -0.756,
-     "favors": "away"
-    },
-    {
-     "stat": "PTS",
-     "label": "puntos",
-     "impact": -0.615,
-     "favors": "away"
-    },
-    {
-     "stat": "FG_PCT",
-     "label": "% de tiro de campo",
-     "impact": -0.562,
-     "favors": "away"
-    }
-   ]
-  },
-  {
-   "game_id": "401910180",
-   "date_utc": "2026-12-24T01:00Z",
-   "et_date": "2026-12-23",
-   "source": "live",
-   "home": {
-    "abbr": "MEM",
-    "name": "Memphis Grizzlies",
-    "l10": "5-5"
-   },
-   "away": {
-    "abbr": "TOR",
-    "name": "Toronto Raptors",
-    "l10": "4-6"
-   },
-   "p_home": 0.4035,
-   "pick": "TOR",
-   "predicted_at": "2026-12-23T16:59:08+00:00",
-   "factors": [
-    {
-     "stat": "TOV",
-     "label": "pérdidas de balón",
-     "impact": -0.5,
+     "impact": -0.462,
      "favors": "away"
     },
     {
      "stat": "REB",
      "label": "rebotes",
-     "impact": 0.478,
-     "favors": "home"
-    },
-    {
-     "stat": "FG_PCT",
-     "label": "% de tiro de campo",
-     "impact": -0.318,
+     "impact": -0.251,
      "favors": "away"
     }
-   ]
-  },
-  {
-   "game_id": "401910181",
-   "date_utc": "2026-12-24T01:00Z",
-   "et_date": "2026-12-23",
-   "source": "live",
-   "home": {
-    "abbr": "MIL",
-    "name": "Milwaukee Bucks",
-    "l10": "2-8"
-   },
-   "away": {
-    "abbr": "MIN",
-    "name": "Minnesota Timberwolves",
-    "l10": "6-4"
-   },
-   "p_home": 0.2932,
-   "pick": "MIN",
-   "predicted_at": "2026-12-23T16:59:08+00:00",
-   "factors": [
-    {
-     "stat": "REB",
-     "label": "rebotes",
-     "impact": -0.383,
-     "favors": "away"
-    },
-    {
-     "stat": "FG_PCT",
-     "label": "% de tiro de campo",
-     "impact": -0.33,
-     "favors": "away"
-    },
-    {
-     "stat": "FG3_PCT",
-     "label": "% de triples",
-     "impact": 0.226,
-     "favors": "home"
-    }
-   ]
-  },
-  {
-   "game_id": "401910182",
-   "date_utc": "2026-12-24T01:00Z",
-   "et_date": "2026-12-23",
-   "source": "live",
-   "home": {
-    "abbr": "NO",
-    "name": "New Orleans Pelicans",
-    "l10": "2-8"
-   },
-   "away": {
-    "abbr": "OKC",
-    "name": "Oklahoma City Thunder",
-    "l10": "5-5"
-   },
-   "p_home": 0.4602,
-   "pick": "OKC",
-   "predicted_at": "2026-12-23T16:59:08+00:00",
-   "factors": [
-    {
-     "stat": "FG_PCT",
-     "label": "% de tiro de campo",
-     "impact": -0.508,
-     "favors": "away"
-    },
-    {
-     "stat": "AST",
-     "label": "asistencias",
-     "impact": 0.394,
-     "favors": "home"
-    },
-    {
-     "stat": "REB",
-     "label": "rebotes",
-     "impact": -0.174,
-     "favors": "away"
-    }
-   ]
-  },
-  {
-   "game_id": "401910183",
-   "date_utc": "2026-12-24T02:00Z",
-   "et_date": "2026-12-23",
-   "source": "live",
-   "home": {
-    "abbr": "PHX",
-    "name": "Phoenix Suns",
-    "l10": "6-4"
-   },
-   "away": {
-    "abbr": "IND",
-    "name": "Indiana Pacers",
-    "l10": "6-4"
-   },
-   "p_home": 0.4818,
-   "pick": "IND",
-   "predicted_at": "2026-12-23T16:59:08+00:00",
-   "factors": [
-    {
-     "stat": "PTS",
-     "label": "puntos",
-     "impact": -0.26,
-     "favors": "away"
-    },
-    {
-     "stat": "AST",
-     "label": "asistencias",
-     "impact": 0.191,
-     "favors": "home"
-    },
-    {
-     "stat": "FG3_PCT",
-     "label": "% de triples",
-     "impact": 0.171,
-     "favors": "home"
-    }
-   ]
+   ],
+   "home_pts": 114,
+   "away_pts": 109,
+   "correct": false
   },
   {
    "game_id": "401910185",
@@ -1011,7 +593,10 @@
      "impact": 0.316,
      "favors": "home"
     }
-   ]
+   ],
+   "home_pts": 111,
+   "away_pts": 117,
+   "correct": true
   },
   {
    "game_id": "401910184",
@@ -1050,49 +635,515 @@
      "impact": 0.121,
      "favors": "home"
     }
-   ]
+   ],
+   "home_pts": 110,
+   "away_pts": 132,
+   "correct": false
   },
   {
-   "game_id": "401910186",
-   "date_utc": "2026-12-24T03:30Z",
+   "game_id": "401910183",
+   "date_utc": "2026-12-24T02:00Z",
    "et_date": "2026-12-23",
    "source": "live",
    "home": {
-    "abbr": "LAC",
-    "name": "LA Clippers",
-    "l10": "1-9"
+    "abbr": "PHX",
+    "name": "Phoenix Suns",
+    "l10": "6-4"
    },
    "away": {
-    "abbr": "GS",
-    "name": "Golden State Warriors",
-    "l10": "5-5"
+    "abbr": "IND",
+    "name": "Indiana Pacers",
+    "l10": "6-4"
    },
-   "p_home": 0.2424,
-   "pick": "GS",
+   "p_home": 0.4818,
+   "pick": "IND",
    "predicted_at": "2026-12-23T16:59:08+00:00",
    "factors": [
     {
      "stat": "PTS",
      "label": "puntos",
+     "impact": -0.26,
+     "favors": "away"
+    },
+    {
+     "stat": "AST",
+     "label": "asistencias",
+     "impact": 0.191,
+     "favors": "home"
+    },
+    {
+     "stat": "FG3_PCT",
+     "label": "% de triples",
+     "impact": 0.171,
+     "favors": "home"
+    }
+   ],
+   "home_pts": 82,
+   "away_pts": 111,
+   "correct": true
+  },
+  {
+   "game_id": "401910182",
+   "date_utc": "2026-12-24T01:00Z",
+   "et_date": "2026-12-23",
+   "source": "live",
+   "home": {
+    "abbr": "NO",
+    "name": "New Orleans Pelicans",
+    "l10": "2-8"
+   },
+   "away": {
+    "abbr": "OKC",
+    "name": "Oklahoma City Thunder",
+    "l10": "5-5"
+   },
+   "p_home": 0.4602,
+   "pick": "OKC",
+   "predicted_at": "2026-12-23T16:59:08+00:00",
+   "factors": [
+    {
+     "stat": "FG_PCT",
+     "label": "% de tiro de campo",
+     "impact": -0.508,
+     "favors": "away"
+    },
+    {
+     "stat": "AST",
+     "label": "asistencias",
+     "impact": 0.394,
+     "favors": "home"
+    },
+    {
+     "stat": "REB",
+     "label": "rebotes",
+     "impact": -0.174,
+     "favors": "away"
+    }
+   ],
+   "home_pts": 98,
+   "away_pts": 108,
+   "correct": true
+  },
+  {
+   "game_id": "401910181",
+   "date_utc": "2026-12-24T01:00Z",
+   "et_date": "2026-12-23",
+   "source": "live",
+   "home": {
+    "abbr": "MIL",
+    "name": "Milwaukee Bucks",
+    "l10": "2-8"
+   },
+   "away": {
+    "abbr": "MIN",
+    "name": "Minnesota Timberwolves",
+    "l10": "6-4"
+   },
+   "p_home": 0.2932,
+   "pick": "MIN",
+   "predicted_at": "2026-12-23T16:59:08+00:00",
+   "factors": [
+    {
+     "stat": "REB",
+     "label": "rebotes",
+     "impact": -0.383,
+     "favors": "away"
+    },
+    {
+     "stat": "FG_PCT",
+     "label": "% de tiro de campo",
+     "impact": -0.33,
+     "favors": "away"
+    },
+    {
+     "stat": "FG3_PCT",
+     "label": "% de triples",
+     "impact": 0.226,
+     "favors": "home"
+    }
+   ],
+   "home_pts": 96,
+   "away_pts": 104,
+   "correct": true
+  },
+  {
+   "game_id": "401910180",
+   "date_utc": "2026-12-24T01:00Z",
+   "et_date": "2026-12-23",
+   "source": "live",
+   "home": {
+    "abbr": "MEM",
+    "name": "Memphis Grizzlies",
+    "l10": "5-5"
+   },
+   "away": {
+    "abbr": "TOR",
+    "name": "Toronto Raptors",
+    "l10": "4-6"
+   },
+   "p_home": 0.4035,
+   "pick": "TOR",
+   "predicted_at": "2026-12-23T16:59:08+00:00",
+   "factors": [
+    {
+     "stat": "TOV",
+     "label": "pérdidas de balón",
+     "impact": -0.5,
+     "favors": "away"
+    },
+    {
+     "stat": "REB",
+     "label": "rebotes",
+     "impact": 0.478,
+     "favors": "home"
+    },
+    {
+     "stat": "FG_PCT",
+     "label": "% de tiro de campo",
+     "impact": -0.318,
+     "favors": "away"
+    }
+   ],
+   "home_pts": 141,
+   "away_pts": 104,
+   "correct": false
+  },
+  {
+   "game_id": "401910179",
+   "date_utc": "2026-12-24T00:30Z",
+   "et_date": "2026-12-23",
+   "source": "live",
+   "home": {
+    "abbr": "PHI",
+    "name": "Philadelphia 76ers",
+    "l10": "4-6"
+   },
+   "away": {
+    "abbr": "HOU",
+    "name": "Houston Rockets",
+    "l10": "7-3"
+   },
+   "p_home": 0.1507,
+   "pick": "HOU",
+   "predicted_at": "2026-12-23T16:59:08+00:00",
+   "factors": [
+    {
+     "stat": "REB",
+     "label": "rebotes",
+     "impact": -0.756,
+     "favors": "away"
+    },
+    {
+     "stat": "PTS",
+     "label": "puntos",
+     "impact": -0.615,
+     "favors": "away"
+    },
+    {
+     "stat": "FG_PCT",
+     "label": "% de tiro de campo",
+     "impact": -0.562,
+     "favors": "away"
+    }
+   ],
+   "home_pts": 97,
+   "away_pts": 124,
+   "correct": true
+  },
+  {
+   "game_id": "401910178",
+   "date_utc": "2026-12-24T00:30Z",
+   "et_date": "2026-12-23",
+   "source": "live",
+   "home": {
+    "abbr": "NY",
+    "name": "New York Knicks",
+    "l10": "3-7"
+   },
+   "away": {
+    "abbr": "UTAH",
+    "name": "Utah Jazz",
+    "l10": "4-6"
+   },
+   "p_home": 0.2822,
+   "pick": "UTAH",
+   "predicted_at": "2026-12-23T16:59:08+00:00",
+   "factors": [
+    {
+     "stat": "FG_PCT",
+     "label": "% de tiro de campo",
+     "impact": -0.388,
+     "favors": "away"
+    },
+    {
+     "stat": "PTS",
+     "label": "puntos",
+     "impact": -0.335,
+     "favors": "away"
+    },
+    {
+     "stat": "TOV",
+     "label": "pérdidas de balón",
+     "impact": 0.322,
+     "favors": "home"
+    }
+   ],
+   "home_pts": 114,
+   "away_pts": 127,
+   "correct": true
+  },
+  {
+   "game_id": "401910177",
+   "date_utc": "2026-12-24T00:30Z",
+   "et_date": "2026-12-23",
+   "source": "live",
+   "home": {
+    "abbr": "MIA",
+    "name": "Miami Heat",
+    "l10": "8-2"
+   },
+   "away": {
+    "abbr": "CHI",
+    "name": "Chicago Bulls",
+    "l10": "5-5"
+   },
+   "p_home": 0.5211,
+   "pick": "MIA",
+   "predicted_at": "2026-12-23T16:59:08+00:00",
+   "factors": [
+    {
+     "stat": "AST",
+     "label": "asistencias",
+     "impact": -0.225,
+     "favors": "away"
+    },
+    {
+     "stat": "PTS",
+     "label": "puntos",
+     "impact": 0.198,
+     "favors": "home"
+    },
+    {
+     "stat": "FT_PCT",
+     "label": "% de tiros libres",
+     "impact": -0.172,
+     "favors": "away"
+    }
+   ],
+   "home_pts": 110,
+   "away_pts": 143,
+   "correct": false
+  },
+  {
+   "game_id": "401910176",
+   "date_utc": "2026-12-24T00:30Z",
+   "et_date": "2026-12-23",
+   "source": "live",
+   "home": {
+    "abbr": "BKN",
+    "name": "Brooklyn Nets",
+    "l10": "6-4"
+   },
+   "away": {
+    "abbr": "SA",
+    "name": "San Antonio Spurs",
+    "l10": "8-2"
+   },
+   "p_home": 0.3748,
+   "pick": "SA",
+   "predicted_at": "2026-12-23T16:59:08+00:00",
+   "factors": [
+    {
+     "stat": "TOV",
+     "label": "pérdidas de balón",
      "impact": -0.465,
      "favors": "away"
     },
     {
      "stat": "FG_PCT",
      "label": "% de tiro de campo",
-     "impact": -0.462,
+     "impact": -0.424,
      "favors": "away"
     },
     {
-     "stat": "REB",
-     "label": "rebotes",
-     "impact": -0.251,
+     "stat": "FG3_PCT",
+     "label": "% de triples",
+     "impact": 0.25,
+     "favors": "home"
+    }
+   ],
+   "home_pts": 90,
+   "away_pts": 94,
+   "correct": true
+  },
+  {
+   "game_id": "401910175",
+   "date_utc": "2026-12-24T00:30Z",
+   "et_date": "2026-12-23",
+   "source": "live",
+   "home": {
+    "abbr": "BOS",
+    "name": "Boston Celtics",
+    "l10": "10-0"
+   },
+   "away": {
+    "abbr": "POR",
+    "name": "Portland Trail Blazers",
+    "l10": "4-6"
+   },
+   "p_home": 0.7642,
+   "pick": "BOS",
+   "predicted_at": "2026-12-23T16:59:08+00:00",
+   "factors": [
+    {
+     "stat": "PTS",
+     "label": "puntos",
+     "impact": 0.505,
+     "favors": "home"
+    },
+    {
+     "stat": "FG3_PCT",
+     "label": "% de triples",
+     "impact": 0.385,
+     "favors": "home"
+    },
+    {
+     "stat": "FG_PCT",
+     "label": "% de tiro de campo",
+     "impact": 0.32,
+     "favors": "home"
+    }
+   ],
+   "home_pts": 107,
+   "away_pts": 104,
+   "correct": true
+  },
+  {
+   "game_id": "401910174",
+   "date_utc": "2026-12-24T00:00Z",
+   "et_date": "2026-12-23",
+   "source": "live",
+   "home": {
+    "abbr": "WSH",
+    "name": "Washington Wizards",
+    "l10": "4-6"
+   },
+   "away": {
+    "abbr": "CLE",
+    "name": "Cleveland Cavaliers",
+    "l10": "4-6"
+   },
+   "p_home": 0.5565,
+   "pick": "WSH",
+   "predicted_at": "2026-12-23T16:59:08+00:00",
+   "factors": [
+    {
+     "stat": "BLK",
+     "label": "tapones",
+     "impact": 0.247,
+     "favors": "home"
+    },
+    {
+     "stat": "AST",
+     "label": "asistencias",
+     "impact": 0.15,
+     "favors": "home"
+    },
+    {
+     "stat": "STL",
+     "label": "robos",
+     "impact": -0.118,
      "favors": "away"
     }
-   ]
-  }
- ],
- "results": [
+   ],
+   "home_pts": 112,
+   "away_pts": 125,
+   "correct": false
+  },
+  {
+   "game_id": "401910173",
+   "date_utc": "2026-12-24T00:00Z",
+   "et_date": "2026-12-23",
+   "source": "live",
+   "home": {
+    "abbr": "ORL",
+    "name": "Orlando Magic",
+    "l10": "7-3"
+   },
+   "away": {
+    "abbr": "CHA",
+    "name": "Charlotte Hornets",
+    "l10": "6-4"
+   },
+   "p_home": 0.6617,
+   "pick": "ORL",
+   "predicted_at": "2026-12-23T16:59:08+00:00",
+   "factors": [
+    {
+     "stat": "REB",
+     "label": "rebotes",
+     "impact": 0.353,
+     "favors": "home"
+    },
+    {
+     "stat": "PTS",
+     "label": "puntos",
+     "impact": 0.209,
+     "favors": "home"
+    },
+    {
+     "stat": "FG3_PCT",
+     "label": "% de triples",
+     "impact": 0.158,
+     "favors": "home"
+    }
+   ],
+   "home_pts": 114,
+   "away_pts": 129,
+   "correct": false
+  },
+  {
+   "game_id": "401910172",
+   "date_utc": "2026-12-24T00:00Z",
+   "et_date": "2026-12-23",
+   "source": "live",
+   "home": {
+    "abbr": "ATL",
+    "name": "Atlanta Hawks",
+    "l10": "5-5"
+   },
+   "away": {
+    "abbr": "DET",
+    "name": "Detroit Pistons",
+    "l10": "5-5"
+   },
+   "p_home": 0.3906,
+   "pick": "DET",
+   "predicted_at": "2026-12-23T16:59:08+00:00",
+   "factors": [
+    {
+     "stat": "REB",
+     "label": "rebotes",
+     "impact": 0.359,
+     "favors": "home"
+    },
+    {
+     "stat": "FG_PCT",
+     "label": "% de tiro de campo",
+     "impact": -0.336,
+     "favors": "away"
+    },
+    {
+     "stat": "FG3_PCT",
+     "label": "% de triples",
+     "impact": -0.31,
+     "favors": "away"
+    }
+   ],
+   "home_pts": 129,
+   "away_pts": 102,
+   "correct": false
+  },
   {
    "game_id": "401910171",
    "date_utc": "2026-12-23T03:30Z",
@@ -1682,48 +1733,6 @@
    "correct": true
   },
   {
-   "game_id": "401910157",
-   "date_utc": "2026-12-21T01:00Z",
-   "et_date": "2026-12-20",
-   "source": "live",
-   "home": {
-    "abbr": "MIL",
-    "name": "Milwaukee Bucks",
-    "l10": "3-7"
-   },
-   "away": {
-    "abbr": "GS",
-    "name": "Golden State Warriors",
-    "l10": "5-5"
-   },
-   "p_home": 0.3785,
-   "pick": "GS",
-   "predicted_at": "2026-12-20T15:30:45+00:00",
-   "factors": [
-    {
-     "stat": "FG3_PCT",
-     "label": "% de triples",
-     "impact": 0.228,
-     "favors": "home"
-    },
-    {
-     "stat": "FG_PCT",
-     "label": "% de tiro de campo",
-     "impact": -0.185,
-     "favors": "away"
-    },
-    {
-     "stat": "PTS",
-     "label": "puntos",
-     "impact": -0.163,
-     "favors": "away"
-    }
-   ],
-   "home_pts": 101,
-   "away_pts": 116,
-   "correct": true
-  },
-  {
    "game_id": "401910156",
    "date_utc": "2026-12-21T01:00Z",
    "et_date": "2026-12-20",
@@ -1763,6 +1772,48 @@
    ],
    "home_pts": 118,
    "away_pts": 115,
+   "correct": true
+  },
+  {
+   "game_id": "401910157",
+   "date_utc": "2026-12-21T01:00Z",
+   "et_date": "2026-12-20",
+   "source": "live",
+   "home": {
+    "abbr": "MIL",
+    "name": "Milwaukee Bucks",
+    "l10": "3-7"
+   },
+   "away": {
+    "abbr": "GS",
+    "name": "Golden State Warriors",
+    "l10": "5-5"
+   },
+   "p_home": 0.3785,
+   "pick": "GS",
+   "predicted_at": "2026-12-20T15:30:45+00:00",
+   "factors": [
+    {
+     "stat": "FG3_PCT",
+     "label": "% de triples",
+     "impact": 0.228,
+     "favors": "home"
+    },
+    {
+     "stat": "FG_PCT",
+     "label": "% de tiro de campo",
+     "impact": -0.185,
+     "favors": "away"
+    },
+    {
+     "stat": "PTS",
+     "label": "puntos",
+     "impact": -0.163,
+     "favors": "away"
+    }
+   ],
+   "home_pts": 101,
+   "away_pts": 116,
    "correct": true
   },
   {
@@ -2354,48 +2405,6 @@
    "correct": true
   },
   {
-   "game_id": "401910143",
-   "date_utc": "2026-12-19T01:00Z",
-   "et_date": "2026-12-18",
-   "source": "live",
-   "home": {
-    "abbr": "NO",
-    "name": "New Orleans Pelicans",
-    "l10": "3-7"
-   },
-   "away": {
-    "abbr": "SAC",
-    "name": "Sacramento Kings",
-    "l10": "2-8"
-   },
-   "p_home": 0.7336,
-   "pick": "NO",
-   "predicted_at": "2026-12-18T16:01:46+00:00",
-   "factors": [
-    {
-     "stat": "PTS",
-     "label": "puntos",
-     "impact": 0.453,
-     "favors": "home"
-    },
-    {
-     "stat": "STL",
-     "label": "robos",
-     "impact": 0.384,
-     "favors": "home"
-    },
-    {
-     "stat": "AST",
-     "label": "asistencias",
-     "impact": 0.37,
-     "favors": "home"
-    }
-   ],
-   "home_pts": 112,
-   "away_pts": 123,
-   "correct": false
-  },
-  {
    "game_id": "401910144",
    "date_utc": "2026-12-19T01:00Z",
    "et_date": "2026-12-18",
@@ -2435,6 +2444,48 @@
    ],
    "home_pts": 107,
    "away_pts": 111,
+   "correct": false
+  },
+  {
+   "game_id": "401910143",
+   "date_utc": "2026-12-19T01:00Z",
+   "et_date": "2026-12-18",
+   "source": "live",
+   "home": {
+    "abbr": "NO",
+    "name": "New Orleans Pelicans",
+    "l10": "3-7"
+   },
+   "away": {
+    "abbr": "SAC",
+    "name": "Sacramento Kings",
+    "l10": "2-8"
+   },
+   "p_home": 0.7336,
+   "pick": "NO",
+   "predicted_at": "2026-12-18T16:01:46+00:00",
+   "factors": [
+    {
+     "stat": "PTS",
+     "label": "puntos",
+     "impact": 0.453,
+     "favors": "home"
+    },
+    {
+     "stat": "STL",
+     "label": "robos",
+     "impact": 0.384,
+     "favors": "home"
+    },
+    {
+     "stat": "AST",
+     "label": "asistencias",
+     "impact": 0.37,
+     "favors": "home"
+    }
+   ],
+   "home_pts": 112,
+   "away_pts": 123,
    "correct": false
   },
   {
@@ -4622,46 +4673,46 @@
    "correct": true
   },
   {
-   "game_id": "401937115",
+   "game_id": "401937114",
    "date_utc": "2026-12-11T03:00Z",
    "et_date": "2026-12-10",
    "source": "live",
    "home": {
-    "abbr": "LAL",
-    "name": "Los Angeles Lakers",
-    "l10": "7-3"
+    "abbr": "GS",
+    "name": "Golden State Warriors",
+    "l10": "4-6"
    },
    "away": {
-    "abbr": "UTAH",
-    "name": "Utah Jazz",
+    "abbr": "DEN",
+    "name": "Denver Nuggets",
     "l10": "5-5"
    },
-   "p_home": 0.4191,
-   "pick": "UTAH",
+   "p_home": 0.1325,
+   "pick": "DEN",
    "predicted_at": "2026-12-10T06:10:03+00:00",
    "factors": [
     {
      "stat": "FG_PCT",
      "label": "% de tiro de campo",
-     "impact": -0.433,
+     "impact": -0.996,
      "favors": "away"
     },
     {
-     "stat": "AST",
-     "label": "asistencias",
-     "impact": 0.192,
-     "favors": "home"
+     "stat": "PTS",
+     "label": "puntos",
+     "impact": -0.451,
+     "favors": "away"
     },
     {
-     "stat": "STL",
-     "label": "robos",
-     "impact": 0.177,
-     "favors": "home"
+     "stat": "FG3_PCT",
+     "label": "% de triples",
+     "impact": -0.417,
+     "favors": "away"
     }
    ],
-   "home_pts": 119,
-   "away_pts": 120,
-   "correct": true
+   "home_pts": 142,
+   "away_pts": 117,
+   "correct": false
   },
   {
    "game_id": "401937116",
@@ -4706,46 +4757,46 @@
    "correct": false
   },
   {
-   "game_id": "401937114",
+   "game_id": "401937115",
    "date_utc": "2026-12-11T03:00Z",
    "et_date": "2026-12-10",
    "source": "live",
    "home": {
-    "abbr": "GS",
-    "name": "Golden State Warriors",
-    "l10": "4-6"
+    "abbr": "LAL",
+    "name": "Los Angeles Lakers",
+    "l10": "7-3"
    },
    "away": {
-    "abbr": "DEN",
-    "name": "Denver Nuggets",
+    "abbr": "UTAH",
+    "name": "Utah Jazz",
     "l10": "5-5"
    },
-   "p_home": 0.1325,
-   "pick": "DEN",
+   "p_home": 0.4191,
+   "pick": "UTAH",
    "predicted_at": "2026-12-10T06:10:03+00:00",
    "factors": [
     {
      "stat": "FG_PCT",
      "label": "% de tiro de campo",
-     "impact": -0.996,
+     "impact": -0.433,
      "favors": "away"
     },
     {
-     "stat": "PTS",
-     "label": "puntos",
-     "impact": -0.451,
-     "favors": "away"
+     "stat": "AST",
+     "label": "asistencias",
+     "impact": 0.192,
+     "favors": "home"
     },
     {
-     "stat": "FG3_PCT",
-     "label": "% de triples",
-     "impact": -0.417,
-     "favors": "away"
+     "stat": "STL",
+     "label": "robos",
+     "impact": 0.177,
+     "favors": "home"
     }
    ],
-   "home_pts": 142,
-   "away_pts": 117,
-   "correct": false
+   "home_pts": 119,
+   "away_pts": 120,
+   "correct": true
   },
   {
    "game_id": "401937113",
@@ -5210,48 +5261,6 @@
    "correct": false
   },
   {
-   "game_id": "401937106",
-   "date_utc": "2026-12-08T01:00Z",
-   "et_date": "2026-12-07",
-   "source": "live",
-   "home": {
-    "abbr": "NO",
-    "name": "New Orleans Pelicans",
-    "l10": "3-7"
-   },
-   "away": {
-    "abbr": "GS",
-    "name": "Golden State Warriors",
-    "l10": "3-7"
-   },
-   "p_home": 0.6607,
-   "pick": "NO",
-   "predicted_at": "2026-12-07T23:30:48+00:00",
-   "factors": [
-    {
-     "stat": "PTS",
-     "label": "puntos",
-     "impact": 0.497,
-     "favors": "home"
-    },
-    {
-     "stat": "FG_PCT",
-     "label": "% de tiro de campo",
-     "impact": -0.443,
-     "favors": "away"
-    },
-    {
-     "stat": "REB",
-     "label": "rebotes",
-     "impact": 0.389,
-     "favors": "home"
-    }
-   ],
-   "home_pts": 119,
-   "away_pts": 120,
-   "correct": false
-  },
-  {
    "game_id": "401937105",
    "date_utc": "2026-12-08T01:00Z",
    "et_date": "2026-12-07",
@@ -5291,6 +5300,48 @@
    ],
    "home_pts": 91,
    "away_pts": 118,
+   "correct": false
+  },
+  {
+   "game_id": "401937106",
+   "date_utc": "2026-12-08T01:00Z",
+   "et_date": "2026-12-07",
+   "source": "live",
+   "home": {
+    "abbr": "NO",
+    "name": "New Orleans Pelicans",
+    "l10": "3-7"
+   },
+   "away": {
+    "abbr": "GS",
+    "name": "Golden State Warriors",
+    "l10": "3-7"
+   },
+   "p_home": 0.6607,
+   "pick": "NO",
+   "predicted_at": "2026-12-07T23:30:48+00:00",
+   "factors": [
+    {
+     "stat": "PTS",
+     "label": "puntos",
+     "impact": 0.497,
+     "favors": "home"
+    },
+    {
+     "stat": "FG_PCT",
+     "label": "% de tiro de campo",
+     "impact": -0.443,
+     "favors": "away"
+    },
+    {
+     "stat": "REB",
+     "label": "rebotes",
+     "impact": 0.389,
+     "favors": "home"
+    }
+   ],
+   "home_pts": 119,
+   "away_pts": 120,
    "correct": false
   },
   {
@@ -6344,48 +6395,6 @@
    "correct": false
   },
   {
-   "game_id": "401910076",
-   "date_utc": "2026-12-03T00:00Z",
-   "et_date": "2026-12-02",
-   "source": "live",
-   "home": {
-    "abbr": "DET",
-    "name": "Detroit Pistons",
-    "l10": "6-4"
-   },
-   "away": {
-    "abbr": "MEM",
-    "name": "Memphis Grizzlies",
-    "l10": "7-3"
-   },
-   "p_home": 0.4513,
-   "pick": "MEM",
-   "predicted_at": "2026-12-02T07:30:18+00:00",
-   "factors": [
-    {
-     "stat": "STL",
-     "label": "robos",
-     "impact": 0.275,
-     "favors": "home"
-    },
-    {
-     "stat": "REB",
-     "label": "rebotes",
-     "impact": -0.266,
-     "favors": "away"
-    },
-    {
-     "stat": "AST",
-     "label": "asistencias",
-     "impact": -0.157,
-     "favors": "away"
-    }
-   ],
-   "home_pts": 97,
-   "away_pts": 89,
-   "correct": false
-  },
-  {
    "game_id": "401910077",
    "date_utc": "2026-12-03T00:00Z",
    "et_date": "2026-12-02",
@@ -6426,6 +6435,48 @@
    "home_pts": 119,
    "away_pts": 103,
    "correct": true
+  },
+  {
+   "game_id": "401910076",
+   "date_utc": "2026-12-03T00:00Z",
+   "et_date": "2026-12-02",
+   "source": "live",
+   "home": {
+    "abbr": "DET",
+    "name": "Detroit Pistons",
+    "l10": "6-4"
+   },
+   "away": {
+    "abbr": "MEM",
+    "name": "Memphis Grizzlies",
+    "l10": "7-3"
+   },
+   "p_home": 0.4513,
+   "pick": "MEM",
+   "predicted_at": "2026-12-02T07:30:18+00:00",
+   "factors": [
+    {
+     "stat": "STL",
+     "label": "robos",
+     "impact": 0.275,
+     "favors": "home"
+    },
+    {
+     "stat": "REB",
+     "label": "rebotes",
+     "impact": -0.266,
+     "favors": "away"
+    },
+    {
+     "stat": "AST",
+     "label": "asistencias",
+     "impact": -0.157,
+     "favors": "away"
+    }
+   ],
+   "home_pts": 97,
+   "away_pts": 89,
+   "correct": false
   },
   {
    "game_id": "401910074",
@@ -6761,636 +6812,6 @@
    ],
    "home_pts": 107,
    "away_pts": 124,
-   "correct": false
-  },
-  {
-   "game_id": "401910067",
-   "date_utc": "2026-12-01T03:00Z",
-   "et_date": "2026-11-30",
-   "source": "live",
-   "home": {
-    "abbr": "SAC",
-    "name": "Sacramento Kings",
-    "l10": "1-9"
-   },
-   "away": {
-    "abbr": "NO",
-    "name": "New Orleans Pelicans",
-    "l10": "2-8"
-   },
-   "p_home": 0.2147,
-   "pick": "NO",
-   "predicted_at": "2026-11-30T23:04:40+00:00",
-   "factors": [
-    {
-     "stat": "TOV",
-     "label": "pérdidas de balón",
-     "impact": -0.444,
-     "favors": "away"
-    },
-    {
-     "stat": "FG_PCT",
-     "label": "% de tiro de campo",
-     "impact": -0.251,
-     "favors": "away"
-    },
-    {
-     "stat": "FG3_PCT",
-     "label": "% de triples",
-     "impact": -0.222,
-     "favors": "away"
-    }
-   ],
-   "home_pts": 105,
-   "away_pts": 113,
-   "correct": true
-  },
-  {
-   "game_id": "401910066",
-   "date_utc": "2026-12-01T01:00Z",
-   "et_date": "2026-11-30",
-   "source": "live",
-   "home": {
-    "abbr": "MIL",
-    "name": "Milwaukee Bucks",
-    "l10": "2-8"
-   },
-   "away": {
-    "abbr": "SA",
-    "name": "San Antonio Spurs",
-    "l10": "8-2"
-   },
-   "p_home": 0.3702,
-   "pick": "SA",
-   "predicted_at": "2026-11-30T23:04:40+00:00",
-   "factors": [
-    {
-     "stat": "FG_PCT",
-     "label": "% de tiro de campo",
-     "impact": -0.371,
-     "favors": "away"
-    },
-    {
-     "stat": "TOV",
-     "label": "pérdidas de balón",
-     "impact": -0.272,
-     "favors": "away"
-    },
-    {
-     "stat": "PTS",
-     "label": "puntos",
-     "impact": -0.1,
-     "favors": "away"
-    }
-   ],
-   "home_pts": 132,
-   "away_pts": 125,
-   "correct": false
-  },
-  {
-   "game_id": "401910065",
-   "date_utc": "2026-12-01T01:00Z",
-   "et_date": "2026-11-30",
-   "source": "live",
-   "home": {
-    "abbr": "DAL",
-    "name": "Dallas Mavericks",
-    "l10": "7-3"
-   },
-   "away": {
-    "abbr": "BOS",
-    "name": "Boston Celtics",
-    "l10": "4-6"
-   },
-   "p_home": 0.5975,
-   "pick": "DAL",
-   "predicted_at": "2026-11-30T23:04:40+00:00",
-   "factors": [
-    {
-     "stat": "PTS",
-     "label": "puntos",
-     "impact": 0.329,
-     "favors": "home"
-    },
-    {
-     "stat": "STL",
-     "label": "robos",
-     "impact": 0.327,
-     "favors": "home"
-    },
-    {
-     "stat": "REB",
-     "label": "rebotes",
-     "impact": -0.226,
-     "favors": "away"
-    }
-   ],
-   "home_pts": 101,
-   "away_pts": 125,
-   "correct": false
-  },
-  {
-   "game_id": "401910063",
-   "date_utc": "2026-12-01T00:30Z",
-   "et_date": "2026-11-30",
-   "source": "live",
-   "home": {
-    "abbr": "BKN",
-    "name": "Brooklyn Nets",
-    "l10": "3-7"
-   },
-   "away": {
-    "abbr": "OKC",
-    "name": "Oklahoma City Thunder",
-    "l10": "2-8"
-   },
-   "p_home": 0.3218,
-   "pick": "OKC",
-   "predicted_at": "2026-11-30T23:04:40+00:00",
-   "factors": [
-    {
-     "stat": "REB",
-     "label": "rebotes",
-     "impact": -0.725,
-     "favors": "away"
-    },
-    {
-     "stat": "TOV",
-     "label": "pérdidas de balón",
-     "impact": -0.367,
-     "favors": "away"
-    },
-    {
-     "stat": "FG3_PCT",
-     "label": "% de triples",
-     "impact": 0.149,
-     "favors": "home"
-    }
-   ],
-   "home_pts": 101,
-   "away_pts": 109,
-   "correct": true
-  },
-  {
-   "game_id": "401910064",
-   "date_utc": "2026-12-01T00:30Z",
-   "et_date": "2026-11-30",
-   "source": "live",
-   "home": {
-    "abbr": "HOU",
-    "name": "Houston Rockets",
-    "l10": "8-2"
-   },
-   "away": {
-    "abbr": "LAL",
-    "name": "Los Angeles Lakers",
-    "l10": "8-2"
-   },
-   "p_home": 0.7561,
-   "pick": "HOU",
-   "predicted_at": "2026-11-30T23:04:40+00:00",
-   "factors": [
-    {
-     "stat": "FG_PCT",
-     "label": "% de tiro de campo",
-     "impact": 0.632,
-     "favors": "home"
-    },
-    {
-     "stat": "STL",
-     "label": "robos",
-     "impact": -0.458,
-     "favors": "away"
-    },
-    {
-     "stat": "REB",
-     "label": "rebotes",
-     "impact": 0.368,
-     "favors": "home"
-    }
-   ],
-   "home_pts": 110,
-   "away_pts": 105,
-   "correct": true
-  },
-  {
-   "game_id": "401910062",
-   "date_utc": "2026-12-01T00:00Z",
-   "et_date": "2026-11-30",
-   "source": "live",
-   "home": {
-    "abbr": "DET",
-    "name": "Detroit Pistons",
-    "l10": "6-4"
-   },
-   "away": {
-    "abbr": "DEN",
-    "name": "Denver Nuggets",
-    "l10": "6-4"
-   },
-   "p_home": 0.4758,
-   "pick": "DEN",
-   "predicted_at": "2026-11-30T23:04:40+00:00",
-   "factors": [
-    {
-     "stat": "STL",
-     "label": "robos",
-     "impact": 0.287,
-     "favors": "home"
-    },
-    {
-     "stat": "REB",
-     "label": "rebotes",
-     "impact": -0.147,
-     "favors": "away"
-    },
-    {
-     "stat": "PTS",
-     "label": "puntos",
-     "impact": -0.126,
-     "favors": "away"
-    }
-   ],
-   "home_pts": 112,
-   "away_pts": 99,
-   "correct": false
-  },
-  {
-   "game_id": "401910061",
-   "date_utc": "2026-12-01T00:00Z",
-   "et_date": "2026-11-30",
-   "source": "live",
-   "home": {
-    "abbr": "CHA",
-    "name": "Charlotte Hornets",
-    "l10": "1-9"
-   },
-   "away": {
-    "abbr": "WSH",
-    "name": "Washington Wizards",
-    "l10": "3-7"
-   },
-   "p_home": 0.2355,
-   "pick": "WSH",
-   "predicted_at": "2026-11-30T23:04:40+00:00",
-   "factors": [
-    {
-     "stat": "FG_PCT",
-     "label": "% de tiro de campo",
-     "impact": -0.865,
-     "favors": "away"
-    },
-    {
-     "stat": "TOV",
-     "label": "pérdidas de balón",
-     "impact": -0.333,
-     "favors": "away"
-    },
-    {
-     "stat": "AST",
-     "label": "asistencias",
-     "impact": 0.324,
-     "favors": "home"
-    }
-   ],
-   "home_pts": 115,
-   "away_pts": 103,
-   "correct": false
-  },
-  {
-   "game_id": "401910060",
-   "date_utc": "2026-11-30T02:00Z",
-   "et_date": "2026-11-29",
-   "source": "live",
-   "home": {
-    "abbr": "SAC",
-    "name": "Sacramento Kings",
-    "l10": "1-9"
-   },
-   "away": {
-    "abbr": "MIN",
-    "name": "Minnesota Timberwolves",
-    "l10": "7-3"
-   },
-   "p_home": 0.1616,
-   "pick": "MIN",
-   "predicted_at": "2026-11-29T18:28:00+00:00",
-   "factors": [
-    {
-     "stat": "REB",
-     "label": "rebotes",
-     "impact": -0.365,
-     "favors": "away"
-    },
-    {
-     "stat": "TOV",
-     "label": "pérdidas de balón",
-     "impact": -0.342,
-     "favors": "away"
-    },
-    {
-     "stat": "FG_PCT",
-     "label": "% de tiro de campo",
-     "impact": -0.3,
-     "favors": "away"
-    }
-   ],
-   "home_pts": 98,
-   "away_pts": 116,
-   "correct": true
-  },
-  {
-   "game_id": "401910059",
-   "date_utc": "2026-11-30T01:30Z",
-   "et_date": "2026-11-29",
-   "source": "live",
-   "home": {
-    "abbr": "GS",
-    "name": "Golden State Warriors",
-    "l10": "4-6"
-   },
-   "away": {
-    "abbr": "LAC",
-    "name": "LA Clippers",
-    "l10": "3-7"
-   },
-   "p_home": 0.2984,
-   "pick": "LAC",
-   "predicted_at": "2026-11-29T18:28:00+00:00",
-   "factors": [
-    {
-     "stat": "FG_PCT",
-     "label": "% de tiro de campo",
-     "impact": -0.592,
-     "favors": "away"
-    },
-    {
-     "stat": "TOV",
-     "label": "pérdidas de balón",
-     "impact": -0.322,
-     "favors": "away"
-    },
-    {
-     "stat": "REB",
-     "label": "rebotes",
-     "impact": 0.179,
-     "favors": "home"
-    }
-   ],
-   "home_pts": 105,
-   "away_pts": 103,
-   "correct": false
-  },
-  {
-   "game_id": "401910055",
-   "date_utc": "2026-11-29T23:00Z",
-   "et_date": "2026-11-29",
-   "source": "live",
-   "home": {
-    "abbr": "DET",
-    "name": "Detroit Pistons",
-    "l10": "6-4"
-   },
-   "away": {
-    "abbr": "ORL",
-    "name": "Orlando Magic",
-    "l10": "6-4"
-   },
-   "p_home": 0.6054,
-   "pick": "DET",
-   "predicted_at": "2026-11-29T18:28:00+00:00",
-   "factors": [
-    {
-     "stat": "STL",
-     "label": "robos",
-     "impact": 0.302,
-     "favors": "home"
-    },
-    {
-     "stat": "PTS",
-     "label": "puntos",
-     "impact": 0.201,
-     "favors": "home"
-    },
-    {
-     "stat": "REB",
-     "label": "rebotes",
-     "impact": -0.148,
-     "favors": "away"
-    }
-   ],
-   "home_pts": 101,
-   "away_pts": 108,
-   "correct": false
-  },
-  {
-   "game_id": "401910056",
-   "date_utc": "2026-11-29T23:00Z",
-   "et_date": "2026-11-29",
-   "source": "live",
-   "home": {
-    "abbr": "NY",
-    "name": "New York Knicks",
-    "l10": "7-3"
-   },
-   "away": {
-    "abbr": "ATL",
-    "name": "Atlanta Hawks",
-    "l10": "8-2"
-   },
-   "p_home": 0.3939,
-   "pick": "ATL",
-   "predicted_at": "2026-11-29T18:28:00+00:00",
-   "factors": [
-    {
-     "stat": "STL",
-     "label": "robos",
-     "impact": -0.263,
-     "favors": "away"
-    },
-    {
-     "stat": "PTS",
-     "label": "puntos",
-     "impact": -0.227,
-     "favors": "away"
-    },
-    {
-     "stat": "AST",
-     "label": "asistencias",
-     "impact": -0.176,
-     "favors": "away"
-    }
-   ],
-   "home_pts": 108,
-   "away_pts": 132,
-   "correct": true
-  },
-  {
-   "game_id": "401910057",
-   "date_utc": "2026-11-29T23:00Z",
-   "et_date": "2026-11-29",
-   "source": "live",
-   "home": {
-    "abbr": "TOR",
-    "name": "Toronto Raptors",
-    "l10": "3-7"
-   },
-   "away": {
-    "abbr": "DEN",
-    "name": "Denver Nuggets",
-    "l10": "7-3"
-   },
-   "p_home": 0.2389,
-   "pick": "DEN",
-   "predicted_at": "2026-11-29T18:28:00+00:00",
-   "factors": [
-    {
-     "stat": "REB",
-     "label": "rebotes",
-     "impact": -0.411,
-     "favors": "away"
-    },
-    {
-     "stat": "PTS",
-     "label": "puntos",
-     "impact": -0.357,
-     "favors": "away"
-    },
-    {
-     "stat": "FG_PCT",
-     "label": "% de tiro de campo",
-     "impact": -0.224,
-     "favors": "away"
-    }
-   ],
-   "home_pts": 118,
-   "away_pts": 105,
-   "correct": false
-  },
-  {
-   "game_id": "401910058",
-   "date_utc": "2026-11-29T23:00Z",
-   "et_date": "2026-11-29",
-   "source": "live",
-   "home": {
-    "abbr": "POR",
-    "name": "Portland Trail Blazers",
-    "l10": "7-3"
-   },
-   "away": {
-    "abbr": "NO",
-    "name": "New Orleans Pelicans",
-    "l10": "2-8"
-   },
-   "p_home": 0.6726,
-   "pick": "POR",
-   "predicted_at": "2026-11-29T18:28:00+00:00",
-   "factors": [
-    {
-     "stat": "REB",
-     "label": "rebotes",
-     "impact": 0.333,
-     "favors": "home"
-    },
-    {
-     "stat": "PTS",
-     "label": "puntos",
-     "impact": 0.306,
-     "favors": "home"
-    },
-    {
-     "stat": "AST",
-     "label": "asistencias",
-     "impact": 0.231,
-     "favors": "home"
-    }
-   ],
-   "home_pts": 112,
-   "away_pts": 109,
-   "correct": true
-  },
-  {
-   "game_id": "401910053",
-   "date_utc": "2026-11-29T22:00Z",
-   "et_date": "2026-11-29",
-   "source": "live",
-   "home": {
-    "abbr": "UTAH",
-    "name": "Utah Jazz",
-    "l10": "2-8"
-   },
-   "away": {
-    "abbr": "PHX",
-    "name": "Phoenix Suns",
-    "l10": "6-4"
-   },
-   "p_home": 0.341,
-   "pick": "PHX",
-   "predicted_at": "2026-11-29T18:28:00+00:00",
-   "factors": [
-    {
-     "stat": "TOV",
-     "label": "pérdidas de balón",
-     "impact": -0.384,
-     "favors": "away"
-    },
-    {
-     "stat": "PTS",
-     "label": "puntos",
-     "impact": -0.191,
-     "favors": "away"
-    },
-    {
-     "stat": "FT_PCT",
-     "label": "% de tiros libres",
-     "impact": -0.189,
-     "favors": "away"
-    }
-   ],
-   "home_pts": 112,
-   "away_pts": 105,
-   "correct": false
-  },
-  {
-   "game_id": "401910051",
-   "date_utc": "2026-11-29T21:00Z",
-   "et_date": "2026-11-29",
-   "source": "live",
-   "home": {
-    "abbr": "MEM",
-    "name": "Memphis Grizzlies",
-    "l10": "8-2"
-   },
-   "away": {
-    "abbr": "LAL",
-    "name": "Los Angeles Lakers",
-    "l10": "8-2"
-   },
-   "p_home": 0.7246,
-   "pick": "MEM",
-   "predicted_at": "2026-11-29T18:28:00+00:00",
-   "factors": [
-    {
-     "stat": "FG_PCT",
-     "label": "% de tiro de campo",
-     "impact": 0.466,
-     "favors": "home"
-    },
-    {
-     "stat": "PTS",
-     "label": "puntos",
-     "impact": 0.26,
-     "favors": "home"
-    },
-    {
-     "stat": "REB",
-     "label": "rebotes",
-     "impact": -0.179,
-     "favors": "away"
-    }
-   ],
-   "home_pts": 95,
-   "away_pts": 103,
    "correct": false
   }
  ]
